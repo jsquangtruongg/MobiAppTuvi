@@ -15,7 +15,7 @@ export const ThemeProvider = ({ children }) => {
   const [isDarkMode, setIsDarkMode] = useState(false);
   
   const theme = {
-    colors: isDarkMode ? Colors.dark : Colors,
+    colors: Colors,
     isDarkMode,
     toggleTheme: () => setIsDarkMode(!isDarkMode),
   };
